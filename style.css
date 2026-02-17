@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+}
+header{
+    background-color: #e4f9f5;
+    height:100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    top: 0;
+}
+.img1{
+
+    position: absolute;
+    left: 70%;
+    top: 7%;
+}
+.img2{
+    position: absolute;
+    left: 250px;
+    bottom: 300px;
+}
+.img3{
+    position: absolute;
+    bottom: 0;
+    left: 30%;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:15%;
+    left: 40%;
+}
+header h2{
+    color: #66bfbf;
+    font-size: 5.5rem;
+    font-family: "Sacramento", cursive;
+    margin: 50px auto 0 auto;
+}
+.name p{
+    color: #66bfbf;
+    font-size: xx-large;
+    font-weight:500;
+    font-family: sans-serif;
+    margin-top: 0.5rem;
+}
+span{
+    text-decoration: underline;
+}
+/* ----------------------------------------------------- */
+footer{
+    bottom: 0;
+    background-color: #66bfbf;
+    padding: 50px 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+a{
+    color: #11999e;
+    text-decoration: none;
+    font-size: medium;
+    font-family: sans-serif;
+}
+.ftop{
+    width: 25%;
+    display: flex;
+    justify-content: space-between;
+}
+.bot{
+    padding: 20px;
+    color: white;
+    font-size:smaller;
+}
+/* -------------------------------------------------------- */
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 5% 0 10%;
+ }
+.top{
+    font-size:40px  ;
+    font-family: sans-serif;
+    color: #66bfbf;
+}
+.first{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.first > img{
+    height: 180px;
+    width: 180px;
+    display: flex;
+    border-radius: 50%;
+}
+.first p{
+    width: 400px;
+    text-align: center;
+    font-size: x-large;
+} 
+hr{
+    border: dotted #eaf6f6 6px;
+    width: 4%;
+    margin: 100px auto;
+}
+.container{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    width: 50%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+}
+.container h4{
+    color:#66bfbf;
+    font-size: larger;
+    font-family: sans-serif;
+}
+.container p{
+    font-size: larger;
+    font-weight: 100;
+    line-height: 1.5;
+}
+.cont2 img{
+    width: 120px;
+    height: 120px;
+    padding-left: 20%;
+}
+.third{
+    width: 100%;
+}
+.if{
+    color:#008e8e ;
+    font-family: sans-serif;
+    font-weight: 600;   
+}
+.love{
+    width: 40%;
+    margin: 40px auto 60px;
+    font-size: larger;
+    line-height: 1.5;
+}
+.third a{
+    text-decoration: none;
+    background-color:#199c9c;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 10px;
+}
